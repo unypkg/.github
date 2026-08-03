@@ -2,8 +2,11 @@
 ![unypkg-github-banner](https://github.com/user-attachments/assets/e5b37366-ce6f-4c7a-983f-ea647c72bc16)
 
 # unypkg
-## Universal, simple and classical Linux package manager
+## Universal, unique + usable Linux package manager
 ### A package manager without complication wherever possible
+#### ● Universal: Runs on any Linux distro
+#### ● Unique: Runs with any package in it's own directory under /uny/pkg/
+#### ● Usable: You can use it 😅
 
 A native toolchain is boostrapped based on Linux From Scratch in a prefix folder: https://github.com/unypkg/base
 
